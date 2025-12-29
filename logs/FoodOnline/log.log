@@ -1,0 +1,40 @@
+[FoodOnline] 2025-12-02 00:29:34  INFO FDApplication:50 - Starting FDApplication using Java 17.0.14 with PID 73660 (D:\javademo\FoodOnline\target\classes started by 16619 in D:\javademo\FoodOnline)
+[FoodOnline] 2025-12-02 00:29:34  INFO FDApplication:654 - No active profile set, falling back to 1 default profile: "default"
+[FoodOnline] 2025-12-02 00:29:36  INFO RepositoryConfigurationDelegate:295 - Multiple Spring Data modules found, entering strict repository configuration mode
+[FoodOnline] 2025-12-02 00:29:36  INFO RepositoryConfigurationDelegate:143 - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+[FoodOnline] 2025-12-02 00:29:36  INFO RepositoryConfigurationDelegate:211 - Finished Spring Data repository scanning in 33 ms. Found 0 Redis repository interfaces.
+[FoodOnline] 2025-12-02 00:29:37  INFO TomcatWebServer:109 - Tomcat initialized with port 8080 (http)
+[FoodOnline] 2025-12-02 00:29:37  INFO Http11NioProtocol:173 - Initializing ProtocolHandler ["http-nio-8080"]
+[FoodOnline] 2025-12-02 00:29:37  INFO StandardService:173 - Starting service [Tomcat]
+[FoodOnline] 2025-12-02 00:29:37  INFO StandardEngine:173 - Starting Servlet engine: [Apache Tomcat/10.1.30]
+[FoodOnline] 2025-12-02 00:29:37  INFO [/]:173 - Initializing Spring embedded WebApplicationContext
+[FoodOnline] 2025-12-02 00:29:37  INFO ServletWebServerApplicationContext:296 - Root WebApplicationContext: initialization completed in 2655 ms
+[FoodOnline] 2025-12-02 00:29:40  INFO DefaultSecurityFilterChain:54 - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@7c0a6f62, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@219a2203, org.springframework.security.web.context.SecurityContextHolderFilter@18918d70, org.springframework.security.web.header.HeaderWriterFilter@1018f702, org.springframework.web.filter.CorsFilter@58fbfefb, org.springframework.security.web.authentication.logout.LogoutFilter@48da5106, com.food.config.JwtAuthenticationFilter@718ad3a6, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@7304ca87, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@396c1228, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1db9c2cf, org.springframework.security.web.session.SessionManagementFilter@50b2ba2c, org.springframework.security.web.access.ExceptionTranslationFilter@48f2d51d, org.springframework.security.web.access.intercept.AuthorizationFilter@4ef277ef]
+[FoodOnline] 2025-12-02 00:29:41  INFO Http11NioProtocol:173 - Starting ProtocolHandler ["http-nio-8080"]
+[FoodOnline] 2025-12-02 00:29:41  INFO TomcatWebServer:241 - Tomcat started on port 8080 (http) with context path ''
+[FoodOnline] 2025-12-02 00:29:41  INFO FDApplication:56 - Started FDApplication in 7.346 seconds (process running for 8.293)
+[FoodOnline] 2025-12-02 00:29:41  INFO FDApplication:18 - server started
+[FoodOnline] 2025-12-02 00:29:53  INFO [/]:173 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[FoodOnline] 2025-12-02 00:29:53  INFO DispatcherServlet:532 - Initializing Servlet 'dispatcherServlet'
+[FoodOnline] 2025-12-02 00:29:53  INFO DispatcherServlet:554 - Completed initialization in 2 ms
+[FoodOnline] 2025-12-02 00:29:53  INFO JwtAuthenticationFilter:38 - 进入JWT过滤器 请求URI: /chat Authorization头: null
+[FoodOnline] 2025-12-02 00:37:34  INFO FDApplication:50 - Starting FDApplication using Java 17.0.14 with PID 74512 (D:\javademo\FoodOnline\target\classes started by 16619 in D:\javademo\FoodOnline)
+[FoodOnline] 2025-12-02 00:37:34  INFO FDApplication:654 - No active profile set, falling back to 1 default profile: "default"
+[FoodOnline] 2025-12-02 00:37:35  INFO RepositoryConfigurationDelegate:295 - Multiple Spring Data modules found, entering strict repository configuration mode
+[FoodOnline] 2025-12-02 00:37:35  INFO RepositoryConfigurationDelegate:143 - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+[FoodOnline] 2025-12-02 00:37:35  INFO RepositoryConfigurationDelegate:211 - Finished Spring Data repository scanning in 18 ms. Found 0 Redis repository interfaces.
+[FoodOnline] 2025-12-02 00:37:35  INFO TomcatWebServer:109 - Tomcat initialized with port 8080 (http)
+[FoodOnline] 2025-12-02 00:37:35  INFO Http11NioProtocol:173 - Initializing ProtocolHandler ["http-nio-8080"]
+[FoodOnline] 2025-12-02 00:37:35  INFO StandardService:173 - Starting service [Tomcat]
+[FoodOnline] 2025-12-02 00:37:35  INFO StandardEngine:173 - Starting Servlet engine: [Apache Tomcat/10.1.30]
+[FoodOnline] 2025-12-02 00:37:36  INFO [/]:173 - Initializing Spring embedded WebApplicationContext
+[FoodOnline] 2025-12-02 00:37:36  INFO ServletWebServerApplicationContext:296 - Root WebApplicationContext: initialization completed in 1616 ms
+[FoodOnline] 2025-12-02 00:37:37  INFO DefaultSecurityFilterChain:54 - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@72c175f1, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@9fd3b61, org.springframework.security.web.context.SecurityContextHolderFilter@1018f702, org.springframework.security.web.header.HeaderWriterFilter@3f78a5ed, org.springframework.web.filter.CorsFilter@4a34de5e, org.springframework.security.web.authentication.logout.LogoutFilter@4e481512, com.food.config.JwtAuthenticationFilter@6fc28e5b, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@a84b6de, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@75507e68, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@48da5106, org.springframework.security.web.session.SessionManagementFilter@4880a9d, org.springframework.security.web.access.ExceptionTranslationFilter@61d24347, org.springframework.security.web.access.intercept.AuthorizationFilter@30b97fcf]
+[FoodOnline] 2025-12-02 00:37:38  INFO Http11NioProtocol:173 - Starting ProtocolHandler ["http-nio-8080"]
+[FoodOnline] 2025-12-02 00:37:38  INFO TomcatWebServer:241 - Tomcat started on port 8080 (http) with context path ''
+[FoodOnline] 2025-12-02 00:37:38  INFO FDApplication:56 - Started FDApplication in 4.291 seconds (process running for 4.898)
+[FoodOnline] 2025-12-02 00:37:38  INFO FDApplication:18 - server started
+[FoodOnline] 2025-12-02 00:37:42  INFO [/]:173 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[FoodOnline] 2025-12-02 00:37:42  INFO DispatcherServlet:532 - Initializing Servlet 'dispatcherServlet'
+[FoodOnline] 2025-12-02 00:37:42  INFO DispatcherServlet:554 - Completed initialization in 1 ms
+[FoodOnline] 2025-12-02 00:37:42  INFO JwtAuthenticationFilter:38 - 进入JWT过滤器 请求URI: /chat Authorization头: null

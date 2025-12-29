@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.food.mapper.OrderMapper">
+    <insert id="submit" parameterType="com.food.domain.po.Order"
+            useGeneratedKeys="true" keyProperty="orderId">
+        INSERT INTO `order` (
+            user_id, create_time, status,
+            contact_phone, delivery_address,
+            total_amount, note
+        ) VALUES (
+                     #{userId}, #{createTime}, #{status},
+                     #{contactPhone}, #{deliveryAddress},
+                     #{totalAmount}, #{note}
+                 )
+    </insert>
+    <select id="pageQuery" resultType="com.food.domain.po.Order"
+            parameterType="com.food.domain.dto.OrderPageQueryDTO">
+        select * from `order`
+        <where>
+            <if test="userId != null">  and user_id = #{userId}</if>
+            <if test="status != null">  and status = #{status}</if>
+        </where>
+        order by create_time desc
+    </select>
+</mapper>

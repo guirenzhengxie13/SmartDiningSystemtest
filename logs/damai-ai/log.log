@@ -1,0 +1,61 @@
+[damai-ai] 2025-12-02 00:22:42  INFO FDApplication:50 - Starting FDApplication using Java 17.0.14 with PID 63420 (D:\javademo\FoodOnline\target\classes started by 16619 in D:\javademo\FoodOnline)
+[damai-ai] 2025-12-02 00:22:42  INFO FDApplication:654 - No active profile set, falling back to 1 default profile: "default"
+[damai-ai] 2025-12-02 00:22:44  INFO RepositoryConfigurationDelegate:295 - Multiple Spring Data modules found, entering strict repository configuration mode
+[damai-ai] 2025-12-02 00:22:44  INFO RepositoryConfigurationDelegate:143 - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+[damai-ai] 2025-12-02 00:22:44  INFO RepositoryConfigurationDelegate:211 - Finished Spring Data repository scanning in 21 ms. Found 0 Redis repository interfaces.
+[damai-ai] 2025-12-02 00:22:44  INFO TomcatWebServer:109 - Tomcat initialized with port 8080 (http)
+[damai-ai] 2025-12-02 00:22:44  INFO Http11NioProtocol:173 - Initializing ProtocolHandler ["http-nio-8080"]
+[damai-ai] 2025-12-02 00:22:44  INFO StandardService:173 - Starting service [Tomcat]
+[damai-ai] 2025-12-02 00:22:44  INFO StandardEngine:173 - Starting Servlet engine: [Apache Tomcat/10.1.30]
+[damai-ai] 2025-12-02 00:22:45  INFO [/]:173 - Initializing Spring embedded WebApplicationContext
+[damai-ai] 2025-12-02 00:22:45  INFO ServletWebServerApplicationContext:296 - Root WebApplicationContext: initialization completed in 2496 ms
+[damai-ai] 2025-12-02 00:22:47  INFO DefaultSecurityFilterChain:54 - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@b791e6e, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@583b4af4, org.springframework.security.web.context.SecurityContextHolderFilter@48f2d51d, org.springframework.security.web.header.HeaderWriterFilter@61d24347, org.springframework.web.filter.CorsFilter@72c175f1, org.springframework.security.web.authentication.logout.LogoutFilter@4fe3f9ef, com.food.config.JwtAuthenticationFilter@7921a37d, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1018f702, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@31de8099, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@9fd3b61, org.springframework.security.web.session.SessionManagementFilter@23cfdfa2, org.springframework.security.web.access.ExceptionTranslationFilter@13731ff4, org.springframework.security.web.access.intercept.AuthorizationFilter@5570dc21]
+[damai-ai] 2025-12-02 00:22:47  INFO Http11NioProtocol:173 - Starting ProtocolHandler ["http-nio-8080"]
+[damai-ai] 2025-12-02 00:22:47  INFO TomcatWebServer:241 - Tomcat started on port 8080 (http) with context path ''
+[damai-ai] 2025-12-02 00:22:47  INFO FDApplication:56 - Started FDApplication in 5.763 seconds (process running for 6.862)
+[damai-ai] 2025-12-02 00:22:47  INFO FDApplication:18 - server started
+[damai-ai] 2025-12-02 00:23:01  INFO [/]:173 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[damai-ai] 2025-12-02 00:23:01  INFO DispatcherServlet:532 - Initializing Servlet 'dispatcherServlet'
+[damai-ai] 2025-12-02 00:23:01  INFO DispatcherServlet:554 - Completed initialization in 1 ms
+[damai-ai] 2025-12-02 00:23:01  INFO JwtAuthenticationFilter:38 - 进入JWT过滤器 请求URI: /chat Authorization头: null
+[damai-ai] 2025-12-02 00:24:39  INFO FDApplication:50 - Starting FDApplication using Java 17.0.14 with PID 71904 (D:\javademo\FoodOnline\target\classes started by 16619 in D:\javademo\FoodOnline)
+[damai-ai] 2025-12-02 00:24:39  INFO FDApplication:654 - No active profile set, falling back to 1 default profile: "default"
+[damai-ai] 2025-12-02 00:24:41  INFO RepositoryConfigurationDelegate:295 - Multiple Spring Data modules found, entering strict repository configuration mode
+[damai-ai] 2025-12-02 00:24:41  INFO RepositoryConfigurationDelegate:143 - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+[damai-ai] 2025-12-02 00:24:41  INFO RepositoryConfigurationDelegate:211 - Finished Spring Data repository scanning in 29 ms. Found 0 Redis repository interfaces.
+[damai-ai] 2025-12-02 00:24:41  INFO TomcatWebServer:109 - Tomcat initialized with port 8080 (http)
+[damai-ai] 2025-12-02 00:24:41  INFO Http11NioProtocol:173 - Initializing ProtocolHandler ["http-nio-8080"]
+[damai-ai] 2025-12-02 00:24:41  INFO StandardService:173 - Starting service [Tomcat]
+[damai-ai] 2025-12-02 00:24:41  INFO StandardEngine:173 - Starting Servlet engine: [Apache Tomcat/10.1.30]
+[damai-ai] 2025-12-02 00:24:42  INFO [/]:173 - Initializing Spring embedded WebApplicationContext
+[damai-ai] 2025-12-02 00:24:42  INFO ServletWebServerApplicationContext:296 - Root WebApplicationContext: initialization completed in 2283 ms
+[damai-ai] 2025-12-02 00:24:45  INFO DefaultSecurityFilterChain:54 - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@87f1201, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@796613b7, org.springframework.security.web.context.SecurityContextHolderFilter@2c86b0ea, org.springframework.security.web.header.HeaderWriterFilter@41f5389f, org.springframework.web.filter.CorsFilter@77622c82, org.springframework.security.web.authentication.logout.LogoutFilter@a72925, com.food.config.JwtAuthenticationFilter@3dd66ff5, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1ba98508, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@30b97fcf, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@44df834c, org.springframework.security.web.session.SessionManagementFilter@1bcf2c64, org.springframework.security.web.access.ExceptionTranslationFilter@22c4354d, org.springframework.security.web.access.intercept.AuthorizationFilter@22ea6051]
+[damai-ai] 2025-12-02 00:24:45  INFO Http11NioProtocol:173 - Starting ProtocolHandler ["http-nio-8080"]
+[damai-ai] 2025-12-02 00:24:45  INFO TomcatWebServer:241 - Tomcat started on port 8080 (http) with context path ''
+[damai-ai] 2025-12-02 00:24:45  INFO FDApplication:56 - Started FDApplication in 6.393 seconds (process running for 7.011)
+[damai-ai] 2025-12-02 00:24:45  INFO FDApplication:18 - server started
+[damai-ai] 2025-12-02 00:25:28  INFO [/]:173 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[damai-ai] 2025-12-02 00:25:28  INFO DispatcherServlet:532 - Initializing Servlet 'dispatcherServlet'
+[damai-ai] 2025-12-02 00:25:28  INFO DispatcherServlet:554 - Completed initialization in 2 ms
+[damai-ai] 2025-12-02 00:25:28  INFO JwtAuthenticationFilter:38 - 进入JWT过滤器 请求URI: /chat Authorization头: null
+[damai-ai] 2025-12-02 00:26:08  INFO FDApplication:50 - Starting FDApplication using Java 17.0.14 with PID 64456 (D:\javademo\FoodOnline\target\classes started by 16619 in D:\javademo\FoodOnline)
+[damai-ai] 2025-12-02 00:26:08  INFO FDApplication:654 - No active profile set, falling back to 1 default profile: "default"
+[damai-ai] 2025-12-02 00:26:10  INFO RepositoryConfigurationDelegate:295 - Multiple Spring Data modules found, entering strict repository configuration mode
+[damai-ai] 2025-12-02 00:26:10  INFO RepositoryConfigurationDelegate:143 - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+[damai-ai] 2025-12-02 00:26:10  INFO RepositoryConfigurationDelegate:211 - Finished Spring Data repository scanning in 36 ms. Found 0 Redis repository interfaces.
+[damai-ai] 2025-12-02 00:26:11  INFO TomcatWebServer:109 - Tomcat initialized with port 8080 (http)
+[damai-ai] 2025-12-02 00:26:11  INFO Http11NioProtocol:173 - Initializing ProtocolHandler ["http-nio-8080"]
+[damai-ai] 2025-12-02 00:26:11  INFO StandardService:173 - Starting service [Tomcat]
+[damai-ai] 2025-12-02 00:26:11  INFO StandardEngine:173 - Starting Servlet engine: [Apache Tomcat/10.1.30]
+[damai-ai] 2025-12-02 00:26:11  INFO [/]:173 - Initializing Spring embedded WebApplicationContext
+[damai-ai] 2025-12-02 00:26:11  INFO ServletWebServerApplicationContext:296 - Root WebApplicationContext: initialization completed in 2710 ms
+[damai-ai] 2025-12-02 00:26:14  INFO DefaultSecurityFilterChain:54 - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@691a5c3a, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5570dc21, org.springframework.security.web.context.SecurityContextHolderFilter@257d3968, org.springframework.security.web.header.HeaderWriterFilter@267b678f, org.springframework.web.filter.CorsFilter@1477d4e6, org.springframework.security.web.authentication.logout.LogoutFilter@4e7151b3, com.food.config.JwtAuthenticationFilter@73958426, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1e09c0b, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2119b989, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@30b97fcf, org.springframework.security.web.session.SessionManagementFilter@c414eb3, org.springframework.security.web.access.ExceptionTranslationFilter@67baa05, org.springframework.security.web.access.intercept.AuthorizationFilter@524dd373]
+[damai-ai] 2025-12-02 00:26:15  INFO Http11NioProtocol:173 - Starting ProtocolHandler ["http-nio-8080"]
+[damai-ai] 2025-12-02 00:26:15  INFO TomcatWebServer:241 - Tomcat started on port 8080 (http) with context path ''
+[damai-ai] 2025-12-02 00:26:15  INFO FDApplication:56 - Started FDApplication in 6.971 seconds (process running for 7.651)
+[damai-ai] 2025-12-02 00:26:15  INFO FDApplication:18 - server started
+[damai-ai] 2025-12-02 00:26:31  INFO [/]:173 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[damai-ai] 2025-12-02 00:26:31  INFO DispatcherServlet:532 - Initializing Servlet 'dispatcherServlet'
+[damai-ai] 2025-12-02 00:26:31  INFO DispatcherServlet:554 - Completed initialization in 2 ms
+[damai-ai] 2025-12-02 00:26:31  INFO JwtAuthenticationFilter:38 - 进入JWT过滤器 请求URI: /chat Authorization头: null
+[damai-ai] 2025-12-02 00:26:41  INFO JwtAuthenticationFilter:38 - 进入JWT过滤器 请求URI: /chat Authorization头: null
