@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+    <Properties>
+        <Property name="PROJECT_NAME">FoodOnline</Property>
+        <Property name="PATTERN">[${PROJECT_NAME}] %d{yyyy-MM-dd HH:mm:ss} %5p %logger{36} - %m%n</Property>
+    </Properties>
+
+    <Appenders>
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="${PATTERN}"/>
+            <ThresholdFilter level="DEBUG" onMatch="ACCEPT" onMismatch="DENY"/>
+        </Console>
+    </Appenders>
+
+    <Loggers>
+        <!-- 1. 保留你需要的核心日志（DEBUG级别） -->
+        <Logger name="com.food.controller.AiChatController" level="DEBUG" additivity="false">
+            <appender-ref ref="Console"/>
+        </Logger>
+        <Logger name="org.springframework.ai.chat.client.advisor.SimpleLoggerAdvisor" level="DEBUG" additivity="false">
+            <appender-ref ref="Console"/>
+        </Logger>
+
+        <!-- 2. 过滤所有冗余日志（设为WARN，不输出DEBUG/INFO） -->
+        <Logger name="sun.rmi" level="WARN" additivity="false"><appender-ref ref="Console"/></Logger>
+        <Logger name="javax.management" level="WARN" additivity="false"><appender-ref ref="Console"/></Logger>
+        <Logger name="org.springframework.boot.availability" level="WARN" additivity="false"><appender-ref ref="Console"/></Logger>
+        <Logger name="org.springframework.context.support.DefaultLifecycleProcessor" level="WARN" additivity="false"><appender-ref ref="Console"/></Logger>
+        <Logger name="io.lettuce" level="WARN" additivity="false"><appender-ref ref="Console"/></Logger>
+        <Logger name="org.springframework.data.redis" level="WARN" additivity="false"><appender-ref ref="Console"/></Logger>
+        <Logger name="org.springframework.scheduling" level="WARN" additivity="false"><appender-ref ref="Console"/></Logger>
+        <Logger name="jdk.internal.httpclient" level="WARN" additivity="false"><appender-ref ref="Console"/></Logger>
+
+        <!-- 3. 根日志器（默认INFO，避免漏网之鱼） -->
+        <Root level="INFO">
+            <appender-ref ref="Console"/>
+        </Root>
+    </Loggers>
+</Configuration>

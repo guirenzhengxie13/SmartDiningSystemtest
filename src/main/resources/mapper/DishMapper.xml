@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.food.mapper.DishMapper">
+    <update id="updateDish" parameterType="com.food.domain.po.Dish">
+        update dish
+        <set>
+            <if test="dishName != null">dish_name = #{dishName},</if>
+            <if test="description != null">description = #{description},</if>
+            <if test="monthlySales !=null">monthly_sales = #{monthlySales},</if>
+            <if test="rating != null">rating = #{rating},</if>
+            <if test="price != null">price = #{price},</if>
+            <if test="imageUrl != null">image_url = #{imageUrl}</if>
+        </set>
+        where dish_id = #{dishId}
+    </update>
+
+    <select id="pageQuery" resultType="com.food.domain.vo.DishVO">
+        select * from dish
+        <where>
+            <if test="dishName != null">
+                and dish.dish_name like concat('%',#{dishName},'%')
+            </if>
+        </where>
+    </select>
+
+    <insert id="saveDish" useGeneratedKeys="true" keyProperty="dishId">
+        insert into dish(dish_name, description,rating, price,image_url)
+            values
+            (#{dishName},#{description},#{rating},#{price},#{imageUrl})
+    </insert>
+
+</mapper>
